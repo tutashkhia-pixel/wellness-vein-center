@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wellness & Vein Center | Miami Beach, FL</title>
+  <meta name="description" content="Wellness & Vein Center — IV Therapy, Aesthetic Treatments, Weight Loss, and Vein Care in Miami Beach. Led by Dr. Shadi Tarazi, MD." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy:   #0B1F3B;
+      --blue:   #0A6CFF;
+      --blue2:  #0B2E8A;
+      --blue3:  #1F5EDB;
+      --light:  #4FA3FF;
+      --pale:   #DCEEFF;
+      --white:  #FFFFFF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--navy);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 4rem;
+      background: rgba(11, 31, 59, 0.96);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav-logo img {
+      height: 48px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.8);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--light); }
+
+    .nav-book {
+      background: var(--blue);
+      color: white !important;
+      padding: 10px 24px !important;
+      border-radius: 4px;
+      letter-spacing: 1px;
+      transition: background 0.2s !important;
+    }
+
+    .nav-book:hover { background: var(--blue3) !important; color: white !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue2) 60%, var(--blue3) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('websitewellnessandveincenter/stock photo_iv therapy.jpg') center/cover no-repeat;
+      opacity: 0.12;
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 780px;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1.05;
+      margin-bottom: 1.5rem;
+      letter-spacing: -1px;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--light);
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: white;
+      padding: 16px 40px;
+      border-radius: 4px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn-primary:hover { background: var(--blue3); transform: translateY(-1px); }
+
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      padding: 16px 40px;
+      border-radius: 4px;
+      border: 1px solid rgba(255,255,255,0.4);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn-secondary:hover { border-color: white; background: rgba(255,255,255,0.05); }
+
+    .hero-stats {
+      margin-top: 4rem;
+      display: flex;
+      gap: 3rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .hero-stat {
+      text-align: center;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: white;
+    }
+
+    .hero-stat span {
+      font-size: 0.75rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+    }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 6rem 2rem; }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 400;
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .section-sub {
+      font-size: 1rem;
+      color: #5a6a7e;
+      line-height: 1.7;
+      max-width: 560px;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* ── SERVICES ── */
+    #services { background: var(--white); }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .services-header .section-sub { margin: 0 auto; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      border: 1px solid #e8eef5;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(10, 46, 138, 0.1);
+    }
+
+    .service-card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .service-card-body {
+      padding: 1.5rem;
+    }
+
+    .service-card-tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: #5a6a7e;
+      line-height: 1.6;
+      margin-bottom: 1.2rem;
+    }
+
+    /* IV sub-items */
+    .iv-items { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.2rem; }
+
+    .iv-item {
+      background: var(--pale);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+    }
+
+    .iv-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.2rem;
+    }
+
+    .iv-item-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .iv-item-price {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--blue);
+    }
+
+    .iv-item-desc {
+      font-size: 0.8rem;
+      color: #5a6a7e;
+      line-height: 1.5;
+    }
+
+    .service-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--blue);
+    }
+
+    .coming-soon {
+      display: inline-block;
+      background: var(--pale);
+      color: var(--blue2);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    /* ── ABOUT ── */
+    #about { background: var(--pale); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-img-wrap {
+      position: relative;
+    }
+
+    .about-img-wrap img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+      height: 500px;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: var(--navy);
+      color: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      text-align: center;
+      min-width: 160px;
+    }
+
+    .about-badge strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    .about-badge span {
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: 0.7;
+    }
+
+    .about-credentials {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin: 2rem 0;
+    }
+
+    .cred-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: #3a4a5e;
+    }
+
+    .cred-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--blue);
+      flex-shrink: 0;
+    }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--white); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-info { display: flex; flex-direction: column; gap: 2rem; }
+
+    .contact-block h4 {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-block p, .contact-block a {
+      font-size: 1rem;
+      color: var(--navy);
+      line-height: 1.7;
+      text-decoration: none;
+    }
+
+    .contact-block a:hover { color: var(--blue); }
+
+    .hours-grid {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.3rem 1.5rem;
+    }
+
+    .hours-grid span { font-size: 0.95rem; color: var(--navy); }
+    .hours-grid span:nth-child(odd) { font-weight: 500; }
+
+    .map-embed {
+      border-radius: 12px;
+      overflow: hidden;
+      height: 380px;
+      border: none;
+      width: 100%;
+    }
+
+    /* ── POLICY BANNER ── */
+    .policy-banner {
+      background: var(--navy);
+      color: white;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .policy-banner h3 {
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      color: var(--light);
+    }
+
+    .policy-banner p {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: rgba(255,255,255,0.75);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #060f1d;
+      color: rgba(255,255,255,0.5);
+      padding: 3rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    footer img { height: 36px; opacity: 0.7; }
+    footer p { font-size: 0.8rem; }
+    footer a { color: rgba(255,255,255,0.5); text-decoration: none; }
+    footer a:hover { color: var(--light); }
+
+    /* ── MOBILE ── */
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { display: none; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .about-badge { position: static; margin-top: 1rem; display: inline-block; }
+      footer { flex-direction: column; text-align: center; padding: 2rem; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 4rem 1.2rem; }
+      .hero { padding: 100px 1.2rem 3rem; }
+      .hero-stats { gap: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#"><img src="websitewellnessandveincenter/logo3.png" alt="Wellness & Vein Center" /></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#book" class="nav-book">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Miami Beach, Florida</p>
+      <h1>Feel Your Best.<br><em>Look Your Best.</em></h1>
+      <p>Personalized IV therapy, aesthetic treatments, weight loss, and vein care — delivered by a board-certified physician in the heart of Miami Beach.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn-primary">Book an Appointment</a>
+        <a href="#services" class="btn-secondary">View Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>Board</strong><span>Certified Physician</span></div>
+        <div class="hero-stat"><strong>9+</strong><span>Services Offered</span></div>
+        <div class="hero-stat"><strong>305</strong><span>857-2626</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="services-header">
+        <p class="section-label">What We Offer</p>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-sub">From IV infusions to aesthetic enhancements — all treatments are physician-led and tailored to your goals.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- IV Therapy -->
+        <div class="service-card">
+          <img class="service-card-img" src="websitewellnessandveincenter/stock photo_iv therapy.jpg" alt="IV Therapy" />
+          <div class="service-card-body">
+            <p class="service-card-tag">Infusion</p>
+            <h3>IV Therapy</h3>
+            <p>Restore, hydrate, and recharge with customized IV infusions designed to support energy, immunity, recovery, and overall wellness.</p>
+            <div class="iv-items">
+              <div class="iv-item">
+                <div class="iv-item-header">
+                  <span class="iv-item-name">Glow & Go Drip</span>
+                  <span class="iv-item-price">$195</span>
+                </div>
+                <p class="iv-item-desc">Vitamin B Complex, Riboflavin — best for dull skin, low energy, pre-event prep.</p>
+              </div>
+              <div class="iv-item">
+                <div class="iv-item-header">
+                  <span class="iv-item-name">Miami Recharge (Myer's)</span>
+                  <span class="iv-item-price">$225</span>
+                </div>
+                <p class="iv-item-desc">B Complex, Vitamin C, Magnesium, Calcium — best for immunity, hangover, stress.</p>
+              </div>
+              <div class="iv-item">
+                <div class="iv-item-header">
+                  <span class="iv-item-name">Cellular Reset (NAD+)</span>
+                  <span class="iv-item-price">From $350</span>
+                </div>
+                <p class="iv-item-desc">250mg or 500mg — cellular repair, mental clarity, anti-aging, performance.</p>
+              </div>
+              <div class="iv-item">
+                <div class="iv-item-header">
+                  <span class="iv-item-name">Hangover Rescue</span>
+                  <span class="iv-item-price">$225</span>
+                </div>
+                <p class="iv-item-desc">IV fluids, B Complex, Vitamin C, Magnesium — rapid hydration and recovery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botox -->
+        <div class="service-card">
+          <img class="service-card-img" src="websitewellnessandveincenter/stock photo_botox.jpg" alt="Aesthetic Treatments" />
+          <div class="service-card-body">
+            <p class="service-card-tag">Aesthetics</p>
+            <h3>Botox & Fillers</h3>
+            <p>Natural-looking enhancements administered with precision and care. Results that refresh — never overdone.</p>
+            <p class="service-price">Pricing varies · 30 min</p>
+          </div>
+        </div>
+
+        <!-- Weight Loss -->
+        <div class="service-card">
+          <img class="service-card-img" src="websitewellnessandveincenter/stock_medical consultations.jpg" alt="Weight Loss" />
+          <div class="service-card-body">
+            <p class="service-card-tag">Weight Loss</p>
+            <h3>GLP-1 Program</h3>
+            <p>Medically supervised weight loss with the latest peptide therapies — personalized to your body and goals.</p>
+            <div class="iv-items">
+              <div class="iv-item">
+                <div class="iv-item-header">
+                  <span class="iv-item-name">Semaglutide</span>
+                  <span class="iv-item-price">From $399/mo</span>
+                </div>
+              </div>
+              <div class="iv-item">
+                <div class="iv-item-header">
+                  <span class="iv-item-name">Tirzepatide</span>
+                  <span class="iv-item-price">From $599/mo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Peptides -->
+        <div class="service-card">
+          <img class="service-card-img" src="websitewellnessandveincenter/stock photo_iv.jpg" alt="Peptides" />
+          <div class="service-card-body">
+            <p class="service-card-tag">Anti-Aging</p>
+            <h3>Peptides</h3>
+            <p>Customized peptide treatments to support metabolism, recovery, and anti-aging. Consult required.</p>
+            <p class="service-price">Custom Pricing · 15–30 min</p>
+          </div>
+        </div>
+
+        <!-- Vein -->
+        <div class="service-card">
+          <img class="service-card-img" src="websitewellnessandveincenter/stock photo_veins.jpg" alt="Sclerotherapy" />
+          <div class="service-card-body">
+            <p class="service-card-tag">Vein Care</p>
+            <h3>Sclerotherapy <span class="coming-soon">Coming Soon</span></h3>
+            <p>Non-surgical treatment for varicose and spider veins on face and legs. Safe, effective, minimal downtime.</p>
+            <p class="service-price">30–60 min</p>
+          </div>
+        </div>
+
+        <!-- Consultations -->
+        <div class="service-card">
+          <img class="service-card-img" src="websitewellnessandveincenter/stock..3.jpg" alt="Medical Consultation" />
+          <div class="service-card-body">
+            <p class="service-card-tag">Medical</p>
+            <h3>Consultations & Evaluations</h3>
+            <p>One-on-one physician consultations and electrolyte & medical evaluations — thorough, personal, unhurried.</p>
+            <p class="service-price">$300 · 30 min</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="websitewellnessandveincenter/stock1...jpg" alt="Dr. Shadi Tarazi" />
+          <div class="about-badge">
+            <strong>Board</strong>
+            <span>Certified MD</span>
+          </div>
+        </div>
+        <div>
+          <p class="section-label">About the Doctor</p>
+          <h2 class="section-title">Dr. Shadi Sami Tarazi, MD</h2>
+          <p style="color:#5a6a7e; line-height:1.8; margin-bottom:1.5rem;">Dr. Tarazi is a board-certified physician in Internal Medicine and Nephrology. He completed his training at the University of Illinois at Chicago and the University of Massachusetts, and has held academic appointments at some of the nation's most respected institutions.</p>
+          <p style="color:#5a6a7e; line-height:1.8; margin-bottom:2rem;">Dr. Tarazi specializes in personalized, results-driven care across medical, wellness, and aesthetic treatments — bringing the rigor of academic medicine to a boutique, patient-first environment.</p>
+          <div class="about-credentials">
+            <div class="cred-item"><span class="cred-dot"></span>Board-Certified Internal Medicine & Nephrology</div>
+            <div class="cred-item"><span class="cred-dot"></span>University of Illinois at Chicago</div>
+            <div class="cred-item"><span class="cred-dot"></span>University of Massachusetts</div>
+            <div class="cred-item"><span class="cred-dot"></span>Tufts University · Boston University</div>
+            <div class="cred-item"><span class="cred-dot"></span>Nova Southeastern University · Florida International University</div>
+          </div>
+          <a href="#book" class="btn-primary" style="display:inline-block; margin-top:1rem;">Book a Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div style="margin-bottom:3rem;">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Location & Hours</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-block">
+            <h4>Address</h4>
+            <p>1680 Michigan Ave, Suite 918<br>Miami Beach, FL 33139</p>
+          </div>
+          <div class="contact-block">
+            <h4>Phone / WhatsApp</h4>
+            <a href="tel:+13058572626">+1 (305) 857-2626</a>
+          </div>
+          <div class="contact-block">
+            <h4>Hours</h4>
+            <div class="hours-grid">
+              <span>Mon – Fri</span><span>8:00 am – 5:00 pm</span>
+              <span>Sat – Sun</span><span>8:00 am – 12:00 pm</span>
+            </div>
+          </div>
+          <div class="contact-block">
+            <h4>Book an Appointment</h4>
+            <p style="margin-bottom:1rem; color:#5a6a7e; font-size:0.9rem;">Call, text, or WhatsApp us anytime. A valid card on file is required to book all appointments.</p>
+            <a href="tel:+13058572626" class="btn-primary" id="book">Call or Text to Book</a>
+          </div>
+        </div>
+        <iframe
+          class="map-embed"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.7!2d-80.1297!3d25.7843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s1680+Michigan+Ave+Suite+918+Miami+Beach+FL+33139!5e0!3m2!1sen!2sus!4v1"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANCELLATION POLICY -->
+  <div class="policy-banner">
+    <div class="container">
+      <h3>Cancellation Policy</h3>
+      <p>Appointments must be canceled or rescheduled at least <strong>24 hours in advance</strong>. Late cancellations and no-shows will incur a fee of 50% of the scheduled service for IV Therapy, or $150 for all other services. A valid card on file is required to book.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <img src="websitewellnessandveincenter/logo3.png" alt="Wellness & Vein Center" />
+    <p>&copy; 2026 Wellness & Vein Center · Miami Beach, FL</p>
+    <p><a href="tel:+13058572626">+1 (305) 857-2626</a></p>
+  </footer>
+
+</body>
+</html>
